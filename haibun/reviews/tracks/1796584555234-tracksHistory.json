@@ -1,0 +1,9 @@
+{
+  "$schema": "https://raw.githubusercontent.com/withhaibun/schemas/main/schemas/FoundHistories.json#1.40.6",
+  "meta": {
+    "date": 1796584555255,
+    "ok": 0,
+    "fail": 0
+  },
+  "histories": {}
+}
