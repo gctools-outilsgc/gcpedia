@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       # Checkout main branch
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           repository: gctools-outilsgc/gcpedia
           ref: ${{github.ref}}
