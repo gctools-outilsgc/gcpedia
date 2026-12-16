@@ -35,7 +35,7 @@ services:
   # ###########################################################################
   gcpedia-db:
     container_name: gcpedia-db
-    image: mariadb:10.3
+    image: mariadb:13.1
     volumes:
       - ./data/db:/var/lib/mysql
     environment:
