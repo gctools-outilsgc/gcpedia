@@ -33,7 +33,7 @@ services:
   # ###########################################################################
   gcpedia-db:
     container_name: gcpedia-db
-    image: mariadb:10.3
+    image: mariadb:13.1
     environment:
       - MYSQL_ROOT_PASSWORD=gcpedia
       - MYSQL_DATABASE=wiki
