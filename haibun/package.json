@@ -17,7 +17,7 @@
     "@haibun/domain-storage": "^1.38.2",
     "@haibun/domain-webpage": "^1.38.2",
     "@haibun/out-review": "^1.38.2",
-    "@haibun/out-xunit": "^1.38.2",
+    "@haibun/out-xunit": "^2.1.0",
     "@haibun/storage-fs": "^1.38.2",
     "@haibun/web-playwright": "^1.38.2",
     "@haibun/web-accessibility-axe": "^1.38.2"
