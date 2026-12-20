@@ -19,7 +19,7 @@
     "@haibun/out-review": "^1.38.2",
     "@haibun/out-xunit": "^1.38.2",
     "@haibun/storage-fs": "^1.38.2",
-    "@haibun/web-playwright": "^1.38.2",
+    "@haibun/web-playwright": "^3.10.0",
     "@haibun/web-accessibility-axe": "^1.38.2"
   }
 }
