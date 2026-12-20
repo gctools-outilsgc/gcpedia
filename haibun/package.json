@@ -14,7 +14,7 @@
   "dependencies": {
     "@haibun/cli": "^1.38.2",
     "@haibun/core": "^1.38.2",
-    "@haibun/domain-storage": "^1.38.2",
+    "@haibun/domain-storage": "^3.10.0",
     "@haibun/domain-webpage": "^1.38.2",
     "@haibun/out-review": "^1.38.2",
     "@haibun/out-xunit": "^1.38.2",
