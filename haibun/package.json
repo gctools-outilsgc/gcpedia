@@ -20,6 +20,6 @@
     "@haibun/out-xunit": "^1.38.2",
     "@haibun/storage-fs": "^1.38.2",
     "@haibun/web-playwright": "^1.38.2",
-    "@haibun/web-accessibility-axe": "^1.38.2"
+    "@haibun/web-accessibility-axe": "^3.10.0"
   }
 }
